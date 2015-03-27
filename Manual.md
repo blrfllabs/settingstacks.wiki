@@ -1,4 +1,4 @@
-# Setting Stacks Manual
+# Introduction to Setting Stacks
 
 Setting Stacks is a Tasker project which partially emulates the behavior of [Setting Profiles](https://play.google.com/store/apps/details?id=com.probeez.profiles&hl=en), which was first released at about the same time Tasker was in its initial beta (ca. spring 2010).  Setting Profiles continues to be a good application, but a lack of maintenance since late 2012 has made it less than compatible with some newer versions of Android and some devices.
 
@@ -40,7 +40,8 @@ Setting Stacks emulates this behavior.
 
 Three steps:
 
-1. Download the Setting Stacks project file from TODO.
+1. Take a moment to read [the license](https://github.com/blrfllabs/settingstacks/blob/master/LICENSE).
+1. Download the [Setting Stacks project file](https://raw.githubusercontent.com/blrfllabs/settingstacks/master/Setting_Stacks.prj.xml).
 1. Import the file into Tasker.
 1. Get started!
 
@@ -165,7 +166,7 @@ Time from 22:30 Till 06:00    -> Perform Task: SS-Enter, Very Quiet Sounds, 9
 
 ## Timed Application of Settings
 
-TODO
+Documentation for this feature will be provided in the second version.  There is an excellent chance that the feature will change in the next version, so avoid using `SS-Timed Enter` and `SS-Timed Exit` until then.
 
 ## Viewing Active Settings
 
