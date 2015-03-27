@@ -19,7 +19,7 @@ This isn't a bad model for some things, but it has two shortcomings:
 
 The first is that applying a setting based on the most-recently-activated profile doesn't always result in the desired behavior.  For example, if there are two profiles called `At Home` and `Overnight` that adjust the ringer volume, the order in which they're triggered determines the final value.  If the device arrives home first and `At Home` sets the ringer volume to 50% and a few hours later `Overnight` sets it to 10%, the ringer stays relatively quiet overnight.  If the device is away from home when the `Overnight` profile engages, the ringer will be set to 10%, but if it arrives home later than that, it will be set to the at-home-but-not-overnight value of 50%.  When the phone rings, the user will be jolted out of bed by a ring much louder than desired.  The only way around this is to put conditional interlocks around applying the settings, which gets very messy very quickly.
 
-The second is that the only settings Tasker can restore are those it's capable of changing.  Using third-party applications like [http://securesettings.intangibleobject.com Secure Settings] requires dealing with restoration of settings manually.
+The second is that the only settings Tasker can restore are those it's capable of changing.  Using third-party applications like [Secure Settings](http://securesettings.intangibleobject.com) requires dealing with restoration of settings manually.
 
 ## Setting Profiles
 
