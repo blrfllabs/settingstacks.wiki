@@ -36,13 +36,13 @@ The use of priorities effectively creates a stack of profiles and ensures that s
 Setting Stacks emulates this behavior.
 
 
-# Installing and Configuring Setting Stacks
+# Installing Setting Stacks
 
 Three steps:
 
 1. Take a moment to read [the license](https://github.com/blrfllabs/settingstacks/blob/master/LICENSE).
-1. Download the [Setting Stacks project file](https://raw.githubusercontent.com/blrfllabs/settingstacks/master/Setting_Stacks.prj.xml).
-1. Import the file into Tasker.
+1. Download the [Setting Stacks project file](https://raw.githubusercontent.com/blrfllabs/settingstacks/master/Setting_Stacks.prj.xml) to your device, preferably in Tasker's `projects` folder.  On most devices, this will be down a path like `/storage/sdcard/tasker/projects`.
+1. Import the file into Tasker.  Andreas Ødegård has a video tutorial on [Pocketables](http://www.pocketables.com/2013/05/how-to-import-tasksprofilesscenesprojects-into-tasker.html) that explains how to do this.
 1. Get started!
 
 # Building Tasks
