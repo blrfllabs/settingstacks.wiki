@@ -172,7 +172,7 @@ Settings can be applied for a period of time by calling `SS-Timed Enter`:
   * **Parameter 1:**  Name of task which applies settings as would be passed to `SS-Enter`.
   * **Parameter 2:**  Duration of time the settings should remain applied in seconds.  If no value is provided, Setting Stacks will display a menu offering several candidate durations.  The `No Time` duration is for debugging and will be replaced with `Forever` in a future version.
 
-Once the elapsed time has expired (within two minutes, which is Tasker's minimum interval for these kinds of checks), the task will be undone.  This can be forced by calling `SS-Timed Exit`:
+Once the elapsed time has expired (within two minutes, which is Tasker's minimum interval for these kinds of checks), the task will be undone.  This can be forced ahead of the expiration time by calling `SS-Timed Exit`:
 
 * `SS-Timed Exit` - Remove previously-applied timed settings ahead of the end of its duration.
   * **Parameter 1:**  Name of task which applied the settings as would be passed to `SS-Exit`.
