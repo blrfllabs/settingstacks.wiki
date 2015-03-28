@@ -83,7 +83,7 @@ The task which sets the defaults should set a value for any setting which non-de
 These tasks will be used as examples in the rest of this document:
 
 ```
-Task "Defaults" - Loud ringer and notification, lock enabled and auto brightness
+Task "Defaults" - Loud ringer and notification, lock enabled, auto brightness
 
 1. Set Variable          %volume, 9
 2. Default Ringtone      Ringer, Bell
@@ -106,7 +106,7 @@ Task "At Home" - Less-obtrustive ringer and notification, lock disabled
 ```
 
 ```
-Task "Overnight" - Very quiet ringer, silent notifications and a very dim screen
+Task "Overnight" - Quiet ringer, silent notifications, dim screen
 
 1. Ringer Volume        2
 2. Notification Volume  0
@@ -166,7 +166,17 @@ Time from 22:30 Till 06:00    -> Perform Task: SS-Enter, Very Quiet Sounds, 9
 
 ## Timed Application of Settings
 
-Documentation for this feature will be provided in the second version.  There is an excellent chance that the feature will change in the next version, so avoid using `SS-Timed Enter` and `SS-Timed Exit` until then.
+Settings can be applied for a period of time by calling `SS-Timed Enter`:
+
+* `SS-Timed Enter` - Apply settings for a period of time at a priority above anything that can be set with `SS-Enter`.
+  * **Parameter 1:**  Name of task which applies settings as would be passed to `SS-Enter`.
+  * **Parameter 2:**  Duration of time the settings should remain applied in seconds.  If no value is provided, Setting Stacks will display a menu offering several candidate durations.  The `No Time` duration is for debugging and will be replaced with `Forever` in a future version.
+
+Once the elapsed 
+
+* `SS-Timed Exit` - Remove previously-applied timed settings ahead of the end of its duration.
+  * **Parameter 1:**  Name of task which applied the settings as would be passed to `SS-Exit`.
+
 
 ## Viewing Active Settings
 
@@ -187,14 +197,13 @@ If the variable `%SS_Verbose` is set, Setting Stacks will use the `Flash` action
 
 ## Maximum Priority
 
-The default range of priorities is `0` through `9`.  Changing the `SS_MaxPri` variable will allow for different values.  Increasing the maximum priority will increase the amount of time it takes for `SS-Exit` to complete.  It is not recommended that this variable be changed to a smaller value without restarting your device.
-
-# Bugs, Deficiencies and To-Dos
-
-**To-Do:**  Having multiple tasks set the screen brightness can result in in annoying display flashing when re-applied.  Need to come up with something that sets a variable that `SS-Apply All` can set once after all other settings have been applied.
-
+The default range of priorities is `0` through `9`.  Changing the `SS_MaxPri` variable will allow for different values.  This variable is set in the `SS-Initialize` task.  Increasing the maximum priority will slightly increase the amount of time it takes for `SS-Exit` to complete.  It is not recommended that this variable be changed to a smaller value without restarting your device.
 
 # Everything Else
+
+## Bugs, Deficiencies and To-Dos
+
+Known bugs, ideas for new features or other outstanding issues are stored as [issues](https://github.com/blrfllabs/settingstacks/issues) for the Setting Stacks project on GitHub.
 
 ## License
 
@@ -211,3 +220,10 @@ Unless required by applicable law or agreed to in writing, software distributed 
 Setting Stacks is provided without support of any kind.  
 
 The author [dogfoods](http://en.wikipedia.org/wiki/Eating_your_own_dog_food) it daily on his personal devices and does his best to weed out as many bugs as possible, but some may slip through.  If you find one or have comments about Setting Stacks, please drop an email to [labs@blrfl.com](mailto:labs@blrfl.com).
+
+## Naming Conventions
+
+The names of everything related to Setting Stacks begins with one of these prefixes:
+
+* `SS-` - Tasks intended for use by end users.
+* `SS_` - Profiles, tasks and variables intended for internal use.  Note that because variable names cannot contain hyphens, all variables use this format, even those the user should modify.  See [Issue 3](https://github.com/blrfllabs/settingstacks/issues/3) for a proposed change.
