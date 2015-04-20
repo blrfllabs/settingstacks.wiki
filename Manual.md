@@ -179,7 +179,7 @@ Once the elapsed time has expired (within two minutes, which is Tasker's minimum
 
 A toggle mechanism is provided to make enabling or disabling a timed task convenient from a Tasker widget:
 
-* `SS-Timed Toggle` - Perform an `SS-Timed Enter` on a task if it is not already present in the list of timed tasks or an `SS-Timed Exit` if it is.
+* `SS-Timed Toggle` - Perform an `SS-Timed Enter` on a task if it is not already present in the list of active timed tasks or an `SS-Timed Exit` if it is.
   * **Parameter 1:**  Name of task which applies the settings as would be passed to `SS-Timed Enter` or `SS-Timed Exit`.
 
 
